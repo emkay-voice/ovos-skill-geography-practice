@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografia praktikatu",
+  "description": "Geografia praktikatu - NBEko 194 estatu kideen hiriburu, kontinente eta mugen galdetegiak eta ikasgaiak, mapak eta banderak pantailan. Konexiorik gabe.",
+  "examples": [
+    "egin hiriburuen galdetegi bat",
+    "egin kontinenteen galdetegi bat",
+    "egin maparen galdetegi bat",
+    "egin banderen galdetegi bat",
+    "irakatsi Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}

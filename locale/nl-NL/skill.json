@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Aardrijkskunde oefenen",
+  "description": "Aardrijkskunde oefenen - quizzen en lessen over hoofdsteden, werelddelen en grenzen van de 194 lidstaten van de VN, met kaarten en vlaggen op het scherm. Volledig offline.",
+  "examples": [
+    "overhoor me over hoofdsteden",
+    "overhoor me over werelddelen",
+    "quiz me over de kaart",
+    "quiz me over vlaggen",
+    "leer me over Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pràctica de geografia",
+  "description": "Pràctica de geografia - qüestionaris i lliçons sobre capitals, continents i fronteres dels 194 estats membres de l'ONU, amb mapes i banderes a la pantalla. Totalment fora de línia.",
+  "examples": [
+    "fes-me un qüestionari de capitals",
+    "fes-me un qüestionari de continents",
+    "fes-me un qüestionari del mapa",
+    "fes-me un qüestionari de banderes",
+    "ensenya'm Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Prática de geografia",
+  "description": "Prática de geografia - quizzes e lições sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, com mapas e bandeiras no ecrã. Totalmente offline.",
+  "examples": [
+    "faz-me um quiz de capitais",
+    "faz-me um quiz de continentes",
+    "faz-me um quiz do mapa",
+    "faz-me um quiz de bandeiras",
+    "ensina-me sobre a Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}

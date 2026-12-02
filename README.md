@@ -3,7 +3,9 @@
 Interactive geography quizzes across the 194 independent UN member
 states - capitals, continents/regions, and land borders, plus a
 teach-then-practice mode covering all three at once. Fully offline,
-available in English, Danish, German, French, and Spanish.
+available in all of Emkay's languages: English, Danish, German,
+Spanish, French, Italian, Dutch, Portuguese (Brazil and Portugal),
+Catalan, Galician and Basque.
 
 It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
 the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Práctica de xeografía",
+  "description": "Práctica de xeografía - cuestionarios e leccións sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, con mapas e bandeiras na pantalla. Totalmente sen conexión.",
+  "examples": [
+    "faime un cuestionario de capitais",
+    "faime un cuestionario de continentes",
+    "faime un cuestionario do mapa",
+    "faime un cuestionario de bandeiras",
+    "ensíname Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}

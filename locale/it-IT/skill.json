@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Esercizi di geografia",
+  "description": "Esercizi di geografia - quiz e lezioni su capitali, continenti e confini dei 194 stati membri dell'ONU, con mappe e bandiere sullo schermo. Completamente offline.",
+  "examples": [
+    "fammi un quiz sulle capitali",
+    "fammi un quiz sui continenti",
+    "fammi un quiz sulla mappa",
+    "fammi un quiz sulle bandiere",
+    "insegnami l'Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}
