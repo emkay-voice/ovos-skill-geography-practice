@@ -1,1 +1,0 @@
-ovos-skill-geography>=0.0.2

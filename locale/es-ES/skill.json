@@ -1,10 +1,10 @@
 {
-  "skill_id": "ovos-skill-geography-practice.andlo",
-  "source": "https://github.com/andlo/ovos-skill-geography-practice",
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
   "package_name": "ovos-skill-geography-practice",
   "pip_spec": "ovos-skill-geography-practice",
-  "license": "GPL-3.0-or-later",
-  "author": "andlo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
   "name": "Entrenamiento de geografía",
   "description": "Entrenamiento de geografía - cuestionarios y aprendizaje de capitales, continentes y fronteras de 194 estados miembros de la ONU. Totalmente sin conexión.",
   "examples": [
@@ -19,7 +19,8 @@
     "educación",
     "capitales",
     "quiz",
-    "niños"
+    "niños",
+    "emkay"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography-practice/main/icon.png"
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
 }

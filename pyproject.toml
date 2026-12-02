@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-geography-practice"
+version = "0.1.0a1"
+description = "Geography practice - quizzes and teach-then-practice for capitals, continents, and country borders across 194 UN member states. Fully offline."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "geography", "education", "capitals", "quiz", "kids"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Education",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-skill-geography>=0.0.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-geography-practice"
+Issues = "https://github.com/emkay-voice/ovos-skill-geography-practice/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-geography-practice.emkay-voice" = "ovos_skill_geography_practice:GeographyPractice"
+
+[tool.setuptools]
+packages = ["ovos_skill_geography_practice"]
+
+[tool.setuptools.package-dir]
+ovos_skill_geography_practice = ""
+
+[tool.setuptools.package-data]
+ovos_skill_geography_practice = ["locale/**/*", "*.json", "*.png", "*.svg"]

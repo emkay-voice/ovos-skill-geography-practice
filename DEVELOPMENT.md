@@ -6,8 +6,8 @@ Quiz + teach-then-practice skill. All data and name-lookup functions
 (`CORE_DATA`, `resolve_country()`, `country_name()`, `capital_entry()`,
 `region_name()`, `resolve_area()`, `countries_in_area()`,
 `render_country_overview()`, etc) are imported from
-[ovos-skill-geography](https://github.com/andlo/ovos-skill-geography)
-(a `requirements.txt` dependency), not duplicated here - see that
+[ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography)
+(a `pyproject.toml` dependency), not duplicated here - see that
 package's DEVELOPMENT.md for the data pipeline and sourcing.
 
 **The border quiz is yes/no, not open-ended.** "Name a country that
@@ -54,16 +54,15 @@ drawing the yes/no comparison country from the full universe.
 
 ## Setup
 ```bash
-git clone https://github.com/andlo/ovos-skill-geography-practice.git
+git clone https://github.com/emkay-voice/ovos-skill-geography-practice.git
 cd ovos-skill-geography-practice
 python3 -m venv .venv && source .venv/bin/activate
 # ovos-skill-geography isn't always on PyPI in lockstep with this
 # repo during development - install it in editable mode from a
-# sibling checkout first if requirements.txt's pinned version isn't
+# sibling checkout first if pyproject.toml's pinned version isn't
 # published yet:
 #   pip install -e ../ovos-skill-geography
-pip install -e .
-pip install -r requirements-test.txt
+pip install -e ".[test]"
 ```
 
 ## Running tests
@@ -82,27 +81,22 @@ path calls `generate_border_question()` with a restricted
 capital, do name files cover every locale, etc) live in
 `ovos-skill-geography`'s own test suite now, not duplicated here.
 
-## Versioning
+## Versioning and releasing
 
-`version.py` follows `VERSION_MAJOR.VERSION_MINOR.VERSION_BUILD[aVERSION_ALPHA]`.
+The version is `version` in `pyproject.toml` (PEP 440: `0.1.0a1`, `0.1.0`).
+Pushing a tag `vX.Y.Z` that matches it runs the tests, builds the wheel,
+publishes it to PyPI (trusted publishing) and makes a GitHub release with the
+commits since the previous tag - see `.github/workflows/publish.yml`.
 
-## Releasing
-
-Releases are tag-triggered (`v*`):
 ```bash
-git add version.py
-git commit -m "chore: bump version to 0.0.X"
-git tag vX.Y.Z
+git commit -am "0.1.0a2"
+git tag v0.1.0a2
 git push && git push --tags
 ```
-Triggers `.github/workflows/test.yml` then `.github/workflows/publish.yml`
-(PyPI via trusted publishing). If `requirements.txt`'s
-`ovos-skill-geography` version bound isn't published yet, CI's
-`pip install -e .` step will fail - publish that dependency first.
 
 ## Style / conventions
 
-- License: GPL-3.0-or-later.
+- License: Apache-2.0.
 - `locale/<lang-code>/` layout, `skill.json` inside each locale
   folder.
 - Present design changes for review before implementing.

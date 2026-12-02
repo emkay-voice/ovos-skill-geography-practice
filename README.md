@@ -5,7 +5,10 @@ states - capitals, continents/regions, and land borders, plus a
 teach-then-practice mode covering all three at once. Fully offline,
 available in English, Danish, German, French, and Spanish.
 
-[![Tests](https://github.com/andlo/ovos-skill-geography-practice/actions/workflows/test.yml/badge.svg)](https://github.com/andlo/ovos-skill-geography-practice/actions/workflows/test.yml)
+It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
+the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
+
+[![Build](https://github.com/emkay-voice/ovos-skill-geography-practice/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-geography-practice/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-geography-practice.svg)](https://pypi.org/project/ovos-skill-geography-practice/)
 
 - [Quiz only - depends on ovos-skill-geography](#quiz-only---depends-on-ovos-skill-geography)
@@ -21,7 +24,7 @@ available in English, Danish, German, French, and Spanish.
 This skill used to bundle its own copy of the country/capital/region
 data and answer facts directly ("what is the capital of France").
 That's been split out into
-[ovos-skill-geography](https://github.com/andlo/ovos-skill-geography),
+[ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography),
 a utility skill this package now depends on - the same relationship
 `ovos-skill-unit-practice` has with `ovos-skill-convert`. Installing
 this skill pulls in `ovos-skill-geography` as a dependency, so both
@@ -45,8 +48,8 @@ independent of any quiz, and its DEVELOPMENT.md for why it's not a
 ## Teach-then-practice
 
 The shared pattern from
-[ovos-skill-math-practice](https://github.com/andlo/ovos-skill-math-practice)
-(see its [issue #1](https://github.com/andlo/ovos-skill-math-practice/issues/1)),
+[ovos-skill-math-practice](https://github.com/emkay-voice/ovos-skill-math-practice)
+(see its [issue #1](https://github.com/emkay-voice/ovos-skill-math-practice/issues/1)),
 adapted for geography: `"teach me about Europe"` (a continent or
 subregion) speaks a combined overview - continent, capital, AND
 borders together - for each country in that region, one at a time
@@ -93,7 +96,7 @@ quizzes above.
   skill restarts.
 - Data quality/coverage caveats (capital-name translation coverage,
   scope limited to 194 UN member states, etc) live in
-  [ovos-skill-geography](https://github.com/andlo/ovos-skill-geography)'s
+  [ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography)'s
   README/CREDITS.md, since that's where the data actually lives now.
 
 ## Install
@@ -110,3 +113,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Tags
 #geography #education #capitals #countries #quiz #kids
+
+## Licence
+
+Apache-2.0
