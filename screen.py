@@ -60,9 +60,10 @@ def text(x, y, s, size=24, fill=WHITE, anchor="middle", weight="normal"):
 
 
 def wrap(s, chars):
-    """Words into lines of at most `chars` characters."""
+    """Words into lines of at most `chars` characters (a no-break space, as
+    in 1 925 000, keeps a number together)."""
     lines, cur = [], ""
-    for word in str(s).split():
+    for word in [w for w in str(s).replace("\n", " ").split(" ") if w]:
         if cur and len(cur) + 1 + len(word) > chars:
             lines.append(cur)
             cur = word
