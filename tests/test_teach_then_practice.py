@@ -49,7 +49,7 @@ def test_teach_me_speaks_every_country_and_records_taught_countries(skill):
 
     assert set(skill._taught_countries) == {"DNK", "SWE", "NOR"}
     assert skill.speak.call_count == 3  # one per country, no repeats requested
-    skill.speak_dialog.assert_called_once_with("teaching_finished", {"count": 3})
+    skill.speak_dialog.assert_called_once_with("teaching_finished", {"count": 3}, wait=True)
 
 
 def test_teach_me_repeats_a_country_when_asked(skill):

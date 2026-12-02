@@ -43,7 +43,7 @@ def test_quiz_capitals_all_wrong(skill):
     final_call = skill.speak_dialog.call_args_list[-1]
     assert final_call == (("quiz_finished", {"correct": 0, "total": 5}), {})
     incorrect_calls = [c for c in skill.speak_dialog.call_args_list if c[0][0] == "quiz_incorrect_capital"]
-    assert incorrect_calls[0] == (("quiz_incorrect_capital", {"country": "France", "capital": "Paris"}), {})
+    assert incorrect_calls[0] == (("quiz_incorrect_capital", {"country": "France", "capital": "Paris"}), {"wait": True})
 
 
 
@@ -62,7 +62,7 @@ def test_quiz_continents_wrong_answer_names_the_right_one(skill):
     with patch("geographypractice_skill.random.choice", return_value="KEN"):
         skill.handle_quiz_continents(_msg())
     incorrect_calls = [c for c in skill.speak_dialog.call_args_list if c[0][0] == "quiz_incorrect_continent"]
-    assert incorrect_calls[0] == (("quiz_incorrect_continent", {"country": "Kenya", "continent": "Africa"}), {})
+    assert incorrect_calls[0] == (("quiz_incorrect_continent", {"country": "Kenya", "continent": "Africa"}), {"wait": True})
 
 
 def test_quiz_borders_true_question_correct_yes_answer(skill):
@@ -89,7 +89,7 @@ def test_quiz_borders_wrong_yes_when_answer_is_no(skill):
     with patch("geographypractice_skill.generate_border_question", return_value=("FRA", "JPN", False)):
         skill.handle_quiz_borders(_msg())
     incorrect_calls = [c for c in skill.speak_dialog.call_args_list if c[0][0] == "quiz_incorrect_border_no"]
-    assert incorrect_calls[0] == (("quiz_incorrect_border_no", {"country": "France", "other": "Japan"}), {})
+    assert incorrect_calls[0] == (("quiz_incorrect_border_no", {"country": "France", "other": "Japan"}), {"wait": True})
 
 
 def test_quiz_borders_wrong_no_when_answer_is_yes(skill):
@@ -98,7 +98,7 @@ def test_quiz_borders_wrong_no_when_answer_is_yes(skill):
     with patch("geographypractice_skill.generate_border_question", return_value=("FRA", "DEU", True)):
         skill.handle_quiz_borders(_msg())
     incorrect_calls = [c for c in skill.speak_dialog.call_args_list if c[0][0] == "quiz_incorrect_border_yes"]
-    assert incorrect_calls[0] == (("quiz_incorrect_border_yes", {"country": "France", "other": "Germany"}), {})
+    assert incorrect_calls[0] == (("quiz_incorrect_border_yes", {"country": "France", "other": "Germany"}), {"wait": True})
 
 
 def test_quiz_borders_question_dialog_receives_both_country_names(skill):

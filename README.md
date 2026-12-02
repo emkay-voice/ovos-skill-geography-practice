@@ -11,6 +11,7 @@ the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
 [![Build](https://github.com/emkay-voice/ovos-skill-geography-practice/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-geography-practice/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-geography-practice.svg)](https://pypi.org/project/ovos-skill-geography-practice/)
 
+- [On a screen](#on-a-screen)
 - [Quiz only - depends on ovos-skill-geography](#quiz-only---depends-on-ovos-skill-geography)
 - [Quiz](#quiz)
 - [Teach-then-practice](#teach-then-practice)
@@ -18,6 +19,26 @@ the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
 - [Known simplifications](#known-simplifications)
 - [Install](#install)
 - [Development](#development)
+
+## On a screen
+
+On a device with a screen - Emkay, a Mark II, any OVOS with a GUI - the
+quiz shows what it asks: the country on a map for its capital (and the
+capital marked once answered), the country's flag and then the world with
+its continent lit, both flags and then both countries on the map for a
+border question. A dot per question turns green or red, and the score comes
+at the end. Teaching shows the region, then every country with its capital
+and flag as it is described. Without a screen it is the same quiz by voice.
+
+<p align="center"><img src="docs/screens.svg" width="900" alt="Six quiz screens: Norway in blue on a map with a question mark; Norway again with Oslo marked; Austria and Switzerland side by side on the map; Italy in blue, unnamed; the flag of Brazil; Iceland with Reykjavík and its flag."></p>
+
+Two quizzes need the screen: `"quiz me on the map"` shows a country in
+blue and you say which it is, `"quiz me on flags"` shows a flag.
+
+The maps come from ovos-skill-geography (`maps.py`, Natural Earth) and the
+flags from [flag-icons](https://github.com/lipis/flag-icons) (MIT), both
+bundled - nothing is fetched. Turn the pictures off with the
+`show_pictures` setting.
 
 ## Quiz only - depends on ovos-skill-geography
 
@@ -44,6 +65,9 @@ independent of any quiz, and its DEVELOPMENT.md for why it's not a
   Germany"), half true and half false, constructed so it can never
   accidentally produce a false negative - see DEVELOPMENT.md for why
   this isn't an open-ended "name a border" question.
+- `"quiz me on the map"` - only on a screen: 5 countries shown in blue
+  on the map, and you say which each is ("it's Italy").
+- `"quiz me on flags"` - only on a screen: 5 flags, and you say whose.
 
 ## Teach-then-practice
 
@@ -68,6 +92,8 @@ quizzes above.
 "quiz me on capitals"
 "quiz me on continents"
 "quiz me on country borders"
+"quiz me on the map"                    (needs a screen)
+"quiz me on flags"                      (needs a screen)
 "teach me about Europe"
 "teach me about Northern Europe"
 "quiz me on what you taught me"

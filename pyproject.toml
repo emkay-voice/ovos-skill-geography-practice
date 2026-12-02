@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
     "ovos-workshop>=0.0.15,<10.0.0",
-    "ovos-skill-geography>=0.0.2",
+    "ovos-skill-geography>=0.1.0a1",
 ]
 
 [project.optional-dependencies]
@@ -45,4 +45,4 @@ packages = ["ovos_skill_geography_practice"]
 ovos_skill_geography_practice = ""
 
 [tool.setuptools.package-data]
-ovos_skill_geography_practice = ["locale/**/*", "*.json", "*.png", "*.svg"]
+ovos_skill_geography_practice = ["locale/**/*", "data/*.json", "*.json", "*.png", "*.svg"]
