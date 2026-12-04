@@ -142,6 +142,6 @@ See [DEVELOPMENT.md](DEVELOPMENT.md).
 ## Tags
 #geography #education #capitals #countries #quiz #kids
 
-## Licence
+## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
