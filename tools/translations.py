@@ -13,7 +13,8 @@
 # limitations under the License.
 
 """The skill's texts in Emkay's further languages - Italian, Dutch,
-Portuguese (Brazil and Portugal), Catalan, Galician and Basque - written
+Portuguese (Brazil and Portugal), Catalan, Galician, Basque, Swedish and
+Norwegian Bokmål - written
 into locale/ next to the five the skill was made with.
 
     python tools/translations.py [path to ovos-skill-geography]
@@ -255,6 +256,77 @@ T["eu-ES"] = {
                "description": "Geografia praktikatu - NBEko 194 estatu kideen hiriburu, kontinente eta mugen galdetegiak eta ikasgaiak, mapak eta banderak pantailan. Konexiorik gabe.",
                "examples": ["egin hiriburuen galdetegi bat", "egin kontinenteen galdetegi bat",
                             "egin maparen galdetegi bat", "egin banderen galdetegi bat", "irakatsi Europa"]},
+}
+
+
+T["sv-SE"] = {
+    "continue_teaching_prompt.dialog": ["säg upprepa för att höra den igen, eller säg något annat för att fortsätta"],
+    "needs_screen.dialog": ["den frågesporten behöver en skärm att visa kartan och flaggorna på, och här har jag ingen. Prova frågesporten om huvudstäder i stället."],
+    "nothing_taught_yet.dialog": ["jag har inte lärt dig något än den här gången - prova lär mig om Europa först"],
+    "no.voc": ["nej", "fel", "det gör det inte", "det gör den inte"],
+    "quiz_borders.intent": ["förhör mig på landgränser", "testa mig på landgränser", "förhör mig på gränser"],
+    "quiz_capitals.intent": ["förhör mig på huvudstäder", "testa mig på huvudstäder"],
+    "quiz_continents.intent": ["förhör mig på kontinenter", "förhör mig på världsdelar", "testa mig på kontinenter"],
+    "quiz_correct.dialog": ["rätt", "det stämmer"],
+    "quiz_finished.dialog": ["du hade {correct} av {total} rätt"],
+    "quiz_flags.intent": ["förhör mig på flaggor", "testa mig på flaggor", "flaggquiz", "visa mig flaggor och låt mig gissa"],
+    "quiz_incorrect_border_no.dialog": ["fel, {country} gränsar inte till {other}"],
+    "quiz_incorrect_border_yes.dialog": ["fel, {country} gränsar till {other}"],
+    "quiz_incorrect_capital.dialog": ["fel, huvudstaden i {country} är {capital}"],
+    "quiz_incorrect_continent.dialog": ["fel, {country} ligger i {continent}"],
+    "quiz_incorrect_country.dialog": ["inte riktigt, det är {country}", "nej, det här är {country}"],
+    "quiz_map.intent": ["förhör mig på kartan", "förhör mig på länder på kartan", "visa mig länder på kartan och låt mig gissa", "kartquiz"],
+    "quiz_no_answer.dialog": ["jag hörde inget svar"],
+    "quiz_question_border.dialog": ["gränsar {country} till {other}"],
+    "quiz_question_capital.dialog": ["vad är huvudstaden i {country}"],
+    "quiz_question_continent.dialog": ["vilken kontinent ligger {country} i"],
+    "quiz_question_flag.dialog": ["vems flagga är det här?", "vilket land har den här flaggan?"],
+    "quiz_question_map.dialog": ["vilket land är det här?", "vad heter det blå landet?"],
+    "quiz_taught.intent": ["förhör mig på det du lärde mig", "förhör mig på det jag just lärde mig"],
+    "region_not_understood.dialog": ["jag känner inte till någon region som heter {region}"],
+    "repeat.voc": ["upprepa", "igen", "säg det igen", "en gång till"],
+    "teaching_finished.dialog": ["det var {count} länder - säg förhör mig på det du lärde mig för att öva på dem"],
+    "teach_me.intent": ["lär mig om {region}", "lär mig geografi för {region}"],
+    "yes.voc": ["ja", "japp", "rätt", "korrekt", "det gör det", "det gör den"],
+    "_skill": {"name": "Geografiövning",
+               "description": "Geografiövning - frågesporter och lektioner om huvudstäder, kontinenter och landgränser för FN:s 194 medlemsländer, med kartor och flaggor på skärmen. Helt offline.",
+               "examples": ["förhör mig på huvudstäder", "förhör mig på kontinenter", "förhör mig på kartan",
+                            "förhör mig på flaggor", "lär mig om Europa"]},
+}
+
+T["nb-NO"] = {
+    "continue_teaching_prompt.dialog": ["si gjenta for å høre den igjen, eller si noe annet for å fortsette"],
+    "needs_screen.dialog": ["den quizen trenger en skjerm å vise kartet og flaggene på, og her har jeg ingen. Prøv quizen om hovedsteder i stedet."],
+    "nothing_taught_yet.dialog": ["jeg har ikke lært deg noe ennå denne gangen - prøv lær meg om Europa først"],
+    "no.voc": ["nei", "feil", "det gjør det ikke", "det gjør den ikke"],
+    "quiz_borders.intent": ["quiz meg i landegrenser", "test meg i landegrenser", "quiz meg i grenser"],
+    "quiz_capitals.intent": ["quiz meg i hovedsteder", "test meg i hovedsteder"],
+    "quiz_continents.intent": ["quiz meg i kontinenter", "quiz meg i verdensdeler", "test meg i kontinenter"],
+    "quiz_correct.dialog": ["riktig", "det stemmer"],
+    "quiz_finished.dialog": ["du fikk {correct} av {total} riktige"],
+    "quiz_flags.intent": ["quiz meg i flagg", "test meg i flagg", "flaggquiz", "vis meg flagg og la meg gjette"],
+    "quiz_incorrect_border_no.dialog": ["feil, {country} grenser ikke til {other}"],
+    "quiz_incorrect_border_yes.dialog": ["feil, {country} grenser til {other}"],
+    "quiz_incorrect_capital.dialog": ["feil, hovedstaden i {country} er {capital}"],
+    "quiz_incorrect_continent.dialog": ["feil, {country} ligger i {continent}"],
+    "quiz_incorrect_country.dialog": ["ikke helt, det er {country}", "nei, dette er {country}"],
+    "quiz_map.intent": ["quiz meg i kartet", "quiz meg i land på kartet", "vis meg land på kartet og la meg gjette", "kartquiz"],
+    "quiz_no_answer.dialog": ["jeg hørte ikke noe svar"],
+    "quiz_question_border.dialog": ["grenser {country} til {other}"],
+    "quiz_question_capital.dialog": ["hva er hovedstaden i {country}"],
+    "quiz_question_continent.dialog": ["hvilket kontinent ligger {country} i"],
+    "quiz_question_flag.dialog": ["hvem sitt flagg er dette?", "hvilket land har dette flagget?"],
+    "quiz_question_map.dialog": ["hvilket land er dette?", "hva heter det blå landet?"],
+    "quiz_taught.intent": ["quiz meg i det du lærte meg", "quiz meg i det jeg nettopp lærte"],
+    "region_not_understood.dialog": ["jeg kjenner ikke en region som heter {region}"],
+    "repeat.voc": ["gjenta", "igjen", "si det igjen", "en gang til"],
+    "teaching_finished.dialog": ["det var {count} land - si quiz meg i det du lærte meg for å øve på dem"],
+    "teach_me.intent": ["lær meg om {region}", "lær meg geografi for {region}"],
+    "yes.voc": ["ja", "jepp", "riktig", "korrekt", "det gjør det", "det gjør den"],
+    "_skill": {"name": "Geografiøving",
+               "description": "Geografiøving - quizer og undervisning i hovedsteder, kontinenter og landegrenser for FNs 194 medlemsland, med kart og flagg på skjermen. Helt offline.",
+               "examples": ["quiz meg i hovedsteder", "quiz meg i kontinenter", "quiz meg i kartet",
+                            "quiz meg i flagg", "lær meg om Europa"]},
 }
 
 

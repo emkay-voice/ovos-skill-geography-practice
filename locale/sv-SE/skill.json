@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografiövning",
+  "description": "Geografiövning - frågesporter och lektioner om huvudstäder, kontinenter och landgränser för FN:s 194 medlemsländer, med kartor och flaggor på skärmen. Helt offline.",
+  "examples": [
+    "förhör mig på huvudstäder",
+    "förhör mig på kontinenter",
+    "förhör mig på kartan",
+    "förhör mig på flaggor",
+    "lär mig om Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}
