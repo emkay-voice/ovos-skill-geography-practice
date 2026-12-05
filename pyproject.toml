@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-geography-practice"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "Geography practice - quizzes and teach-then-practice for capitals, continents, and country borders across 194 UN member states. Fully offline."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
     "ovos-workshop>=0.0.15,<10.0.0",
-    "ovos-skill-geography>=0.1.0a1",
+    "ovos-skill-geography>=0.1.0",
 ]
 
 [project.optional-dependencies]
