@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pip_spec": "ovos-skill-geography-practice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografiøving",
+  "description": "Geografiøving - quizer og undervisning i hovedsteder, kontinenter og landegrenser for FNs 194 medlemsland, med kart og flagg på skjermen. Helt offline.",
+  "examples": [
+    "quiz meg i hovedsteder",
+    "quiz meg i kontinenter",
+    "quiz meg i kartet",
+    "quiz meg i flagg",
+    "lær meg om Europa"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png"
+}

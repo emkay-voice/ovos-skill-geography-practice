@@ -1,0 +1,14 @@
+{"utterance": "förhör mig på landgränser", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders", "machine_generated": true, "needs_manual": true}
+{"utterance": "testa mig på landgränser", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på huvudstäder", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals", "machine_generated": true, "needs_manual": true}
+{"utterance": "testa mig på huvudstäder", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på kontinenter", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på världsdelar", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på flaggor", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags", "machine_generated": true, "needs_manual": true}
+{"utterance": "testa mig på flaggor", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på kartan", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på länder på kartan", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på det du lärde mig", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "förhör mig på det jag just lärde mig", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig om Afrika", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me", "machine_generated": true, "needs_manual": true}
+{"utterance": "lär mig geografi för Afrika", "lang": "sv-SE", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me", "machine_generated": true, "needs_manual": true}

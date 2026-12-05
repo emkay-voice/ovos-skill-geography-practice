@@ -1,0 +1,14 @@
+{"utterance": "quiz meg i landegrenser", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders", "machine_generated": true, "needs_manual": true}
+{"utterance": "test meg i landegrenser", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i hovedsteder", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals", "machine_generated": true, "needs_manual": true}
+{"utterance": "test meg i hovedsteder", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i kontinenter", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i verdensdeler", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i flagg", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags", "machine_generated": true, "needs_manual": true}
+{"utterance": "test meg i flagg", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i kartet", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i land på kartet", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i det du lærte meg", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "quiz meg i det jeg nettopp lærte", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg om Afrika", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me", "machine_generated": true, "needs_manual": true}
+{"utterance": "lær meg geografi for Afrika", "lang": "nb-NO", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me", "machine_generated": true, "needs_manual": true}
