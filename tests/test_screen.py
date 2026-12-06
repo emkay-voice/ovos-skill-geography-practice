@@ -65,7 +65,7 @@ def test_flags_are_well_formed_on_their_own():
 
 def test_capitals_quiz_shows_the_country_then_the_capital(skill, gui, monkeypatch):
     monkeypatch.setattr("ovos_skill_geography_practice.random.choice", lambda seq: "FRA")
-    skill.get_response = MagicMock(return_value="paris")
+    skill.listen_for_answer = MagicMock(return_value="paris")
     skill.handle_quiz_capitals(_msg())
     shown = pictures(gui)
     assert len(shown) == 11  # five questions, five answers, the score
@@ -79,7 +79,7 @@ def test_map_quiz_finds_the_country_in_an_answer(skill, gui, monkeypatch):
     monkeypatch.setattr("ovos_skill_geography_practice.generate_country_questions",
                         lambda n: ["FRA", "DEU", "ITA", "ESP", "DNK"])
     answers = iter(["it's France", "germany", "I think Italy", "Portugal", "denmark"])
-    skill.get_response = MagicMock(side_effect=lambda *a, **k: next(answers))
+    skill.listen_for_answer = MagicMock(side_effect=lambda *a, **k: next(answers))
     skill.handle_quiz_map(_msg())
     final = skill.speak_dialog.call_args_list[-1]
     assert final.args == ("quiz_finished", {"correct": 4, "total": 5})
@@ -91,7 +91,7 @@ def test_map_quiz_finds_the_country_in_an_answer(skill, gui, monkeypatch):
 def test_flag_quiz(skill, gui, monkeypatch):
     monkeypatch.setattr("ovos_skill_geography_practice.generate_country_questions",
                         lambda n: ["BRA"] * 5)
-    skill.get_response = MagicMock(return_value="brazil")
+    skill.listen_for_answer = MagicMock(return_value="brazil")
     skill.handle_quiz_flags(_msg())
     assert skill.speak_dialog.call_args_list[-1].args == ("quiz_finished", {"correct": 5, "total": 5})
 
@@ -103,16 +103,16 @@ def test_map_and_flag_quizzes_need_a_screen(skill, monkeypatch, handler):
     monkeypatch.setattr(type(skill), "gui", gui, raising=False)
     monkeypatch.setattr(type(skill), "settings", {}, raising=False)
     skill.speak_dialog = MagicMock()
-    skill.get_response = MagicMock()
+    skill.listen_for_answer = MagicMock()
     getattr(skill, handler)(_msg())
     skill.speak_dialog.assert_called_once_with("needs_screen")
-    skill.get_response.assert_not_called()
+    skill.listen_for_answer.assert_not_called()
 
 
 def test_border_answer_shows_both_countries(skill, gui, monkeypatch):
     monkeypatch.setattr("ovos_skill_geography_practice.generate_border_question",
                         lambda country_codes=None: ("AUT", "CHE", True))
-    skill.get_response = MagicMock(return_value="yes")
+    skill.listen_for_answer = MagicMock(return_value="yes")
     skill.voc_match = MagicMock(side_effect=lambda u, v: v == "yes")
     skill.handle_quiz_borders(_msg())
     shown = pictures(gui)
@@ -120,7 +120,7 @@ def test_border_answer_shows_both_countries(skill, gui, monkeypatch):
 
 
 def test_teaching_shows_the_region_then_each_country(skill, gui):
-    skill.get_response = MagicMock(return_value="next")
+    skill.listen_for_answer = MagicMock(return_value="next")
     skill.voc_match = MagicMock(return_value=False)
     skill.handle_teach_me(_msg(region="Northern Europe"))
     shown = pictures(gui)
@@ -138,7 +138,7 @@ def test_nothing_is_shown_with_pictures_turned_off(skill, monkeypatch):
     monkeypatch.setattr(type(skill), "gui", gui, raising=False)
     monkeypatch.setattr(type(skill), "settings", {"show_pictures": False}, raising=False)
     skill.speak_dialog = MagicMock()
-    skill.get_response = MagicMock(return_value="paris")
+    skill.listen_for_answer = MagicMock(return_value="paris")
     skill.handle_quiz_capitals(_msg())
     gui.show_page.assert_not_called()
-    assert skill.get_response.call_count == 5
+    assert skill.listen_for_answer.call_count == 5
