@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#DB4062' width='50' height='50' style='vertical-align:bottom'/> Geography Practice
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png' card_color='#DB4062' width='50' height='50' style='vertical-align:bottom'/> Geography Practice
 
 Interactive geography quizzes across the 194 independent UN member
 states - capitals, continents/regions, and land borders, plus a
@@ -32,7 +32,7 @@ border question. A dot per question turns green or red, and the score comes
 at the end. Teaching shows the region, then every country with its capital
 and flag as it is described. Without a screen it is the same quiz by voice.
 
-<p align="center"><img src="docs/screens.svg" width="900" alt="Six quiz screens: Norway in blue on a map with a question mark; Norway again with Oslo marked; Austria and Switzerland side by side on the map; Italy in blue, unnamed; the flag of Brazil; Iceland with Reykjavík and its flag."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/docs/screens.svg" width="900" alt="Six quiz screens: Norway in blue on a map with a question mark; Norway again with Oslo marked; Austria and Switzerland side by side on the map; Italy in blue, unnamed; the flag of Brazil; Iceland with Reykjavík and its flag."></p>
 
 Two quizzes need the screen: `"quiz me on the map"` shows a country in
 blue and you say which it is, `"quiz me on flags"` shows a flag.
@@ -140,7 +140,7 @@ pip install ovos-skill-geography-practice
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-geography-practice/blob/main/DEVELOPMENT.md).
 
 ## Category
 **Education**
