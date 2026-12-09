@@ -1,0 +1,15 @@
+{"utterance": "fes-me un qüestionari de fronteres", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "pregunta'm sobre les fronteres dels països", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "fes-me un qüestionari de capitals", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "pregunta'm sobre capitals", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "fes-me un qüestionari de continents", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "pregunta'm sobre continents", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "fes-me un qüestionari de banderes", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "qüestionari de banderes", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "ensenya'm banderes i deixa'm endevinar", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "fes-me un qüestionari del mapa", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "ensenya'm països al mapa i deixa'm endevinar", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "qüestionari del mapa", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "pregunta'm sobre el que m'has ensenyat", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "fes-me un qüestionari del que acabo d'aprendre", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "ensenya'm Europa", "lang": "ca-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me.intent", "machine_generated": true}

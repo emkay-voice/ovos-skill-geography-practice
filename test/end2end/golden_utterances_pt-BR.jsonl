@@ -1,0 +1,15 @@
+{"utterance": "me faça um quiz de fronteiras", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "me pergunte sobre fronteiras entre países", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "me faça um quiz de capitais", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "me pergunte sobre capitais", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "me faça um quiz de continentes", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "me pergunte sobre continentes", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "me faça um quiz de bandeiras", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "quiz de bandeiras", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "me mostre bandeiras e me deixe adivinhar", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "me faça um quiz do mapa", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "me mostre países no mapa e me deixe adivinhar", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "quiz do mapa", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "me pergunte sobre o que você me ensinou", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "me faça um quiz sobre o que acabei de aprender", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "me ensine sobre a Europa", "lang": "pt-BR", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me.intent", "machine_generated": true}

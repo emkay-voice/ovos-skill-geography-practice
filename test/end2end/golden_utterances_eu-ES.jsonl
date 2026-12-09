@@ -1,0 +1,15 @@
+{"utterance": "egin mugen galdetegi bat", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "galdetu herrialdeen mugei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "egin hiriburuen galdetegi bat", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "galdetu hiriburuei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "egin kontinenteen galdetegi bat", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "galdetu kontinenteei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "egin banderen galdetegi bat", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "banderen galdetegia", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "erakutsi banderak eta utzi asmatzen", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "egin maparen galdetegi bat", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "erakutsi herrialdeak mapan eta utzi asmatzen", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "maparen galdetegia", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "galdetu irakatsi didazunari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "egin galdetegi bat ikasi berri dudanari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "irakatsi Europa", "lang": "eu-ES", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me.intent", "machine_generated": true}

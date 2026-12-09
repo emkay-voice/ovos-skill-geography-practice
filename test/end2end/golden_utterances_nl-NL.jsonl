@@ -1,0 +1,15 @@
+{"utterance": "overhoor me over grenzen", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "quiz me over landsgrenzen", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_borders.intent", "machine_generated": true}
+{"utterance": "overhoor me over hoofdsteden", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "quiz me over hoofdsteden", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_capitals.intent", "machine_generated": true}
+{"utterance": "overhoor me over werelddelen", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "quiz me over continenten", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_continents.intent", "machine_generated": true}
+{"utterance": "quiz me over vlaggen", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "vlaggenquiz", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "laat me vlaggen zien en laat me raden", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_flags.intent", "machine_generated": true}
+{"utterance": "quiz me over de kaart", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "laat me landen op de kaart zien en laat me raden", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "kaartquiz", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_map.intent", "machine_generated": true}
+{"utterance": "overhoor me over wat je me geleerd hebt", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "quiz me over wat ik net geleerd heb", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "quiz_taught.intent", "machine_generated": true}
+{"utterance": "leer me over Europa", "lang": "nl-NL", "skill_id": "ovos-skill-geography-practice.emkay-voice", "intent_label": "teach_me.intent", "machine_generated": true}
