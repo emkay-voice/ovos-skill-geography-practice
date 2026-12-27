@@ -133,6 +133,28 @@ An answer is heard without the wake word (`answer_seconds`, 30 seconds),
 however long you think – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening). After a quiet while it says "take your time", then "are you
 still there?".
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-geography-practice.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `show_pictures` | `true` | Show pictures on the screen |
+| `answer_seconds` | `30` | How long it waits for an answer before it says "take your time" |
+| `break_seconds` | `600` | After "I need a break": how long it listens for "ready" before it wants the wake word |
+| `calm` | not set | `true` gives half as long again to answer. Not set, it follows the learner in [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core), if you have it |
+
+For example, more time to think:
+
+```json
+{
+  "answer_seconds": 60
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep
+the rest. Changes work at once.
+
 ## Install
 ```bash
 pip install ovos-skill-geography-practice
